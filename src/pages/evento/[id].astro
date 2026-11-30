@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content'
 import { IconCalendarEvent, IconLanguage, IconMapPin, IconMasksTheater } from '@tabler/icons-astro'
 import Backdrop from '../../components/Backdrop.astro'
-import iso6391 from '../../iso-639-1'
 import Layout from '../../layouts/Layout.astro'
 import { AGE_RATINGS, capitalize } from '../../util'
 
@@ -23,9 +22,11 @@ if (genres.length > 1) {
 }
 genreStr = capitalize(genreStr)
 
+const displayNames = new Intl.DisplayNames(['pt-PT'], { type: 'language' })
+
 const lang = {
-    audio: iso6391[event.data.movie.language.audio],
-    subtitles: event.data.movie.language.subtitles ? iso6391[event.data.movie.language.subtitles] : undefined,
+    audio: displayNames.of(event.data.movie.language.audio),
+    subtitles: event.data.movie.language.subtitles ? displayNames.of(event.data.movie.language.subtitles) : undefined,
 }
 
 const dtf = new Intl.DateTimeFormat('pt-PT', {

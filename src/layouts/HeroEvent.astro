@@ -8,9 +8,12 @@ import { capitalize } from '../util'
 
 const { title } = Astro.props
 
+const now = Date.now()
 const events = await getCollection('events')
 
-const event = events.toSorted((a, b) => b.data.date.getTime() - a.data.date.getTime())[0]
+const event = events
+    .filter(event => event.data.date.getTime() >= now)
+    .toSorted((a, b) => a.data.date.getTime() - b.data.date.getTime())[0]
 
 const dtf = new Intl.DateTimeFormat('pt-PT', {
     timeZone: 'Europe/Lisbon',
@@ -60,8 +63,8 @@ endDate.setMinutes(endDate.getMinutes() + event.data.duration)
                         <IconArrowRight />
                     </a>
                     {
-                        events.length > 1 && (
-                            <a href="/eventos#arquivo">Ver outros eventos</a>
+                        events.length > 1 && Astro.url.pathname.replace(/\/$/, '') !== '/eventos' && (
+                            <a href="/eventos">Ver outros eventos</a>
                         )
                     }
                 </div>
