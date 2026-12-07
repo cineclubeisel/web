@@ -24,4 +24,4 @@ location: Auditório A
 
 > **Sessão dupla com [2046 (2004)](/evento/2046)**
 
-O ciclo Wong Kar-wai continua com In the Mood for Love (2000). Unidos pela ausência dos seus cônjuges e pela descoberta de uma traição mútua, dois vizinhos veem nascer um sentimento inesperado: um amor reprimido pelo medo de cometerem os mesmos erros de quem os feriu. Esperamos por ti na sexta-feira, 4 de dezembro, no Auditório A.
+O ciclo Wong Kar-wai continua com In the Mood for Love (2000). Unidos pela ausência dos seus cônjuges e pela descoberta de uma traição mútua, dois vizinhos veem nascer um sentimento inesperado: um amor reprimido pelo medo de cometerem os mesmos erros de quem os feriu. Esperamos por ti na terça-feira, 15 de dezembro, no Auditório A.
