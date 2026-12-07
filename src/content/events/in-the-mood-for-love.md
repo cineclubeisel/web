@@ -17,9 +17,11 @@ movie:
         letterboxd: https://letterboxd.com/film/in-the-mood-for-love/
         tmdb: https://www.themoviedb.org/movie/843
         imdb: https://www.imdb.com/title/tt0118694/
-date: 2026-12-04T14:00:00Z
-duration: 150
+date: 2026-12-15T14:00:00Z
+duration: 120
 location: Auditório A
 ---
 
-Abrimos o ciclo de cinema de Wong Kar-wai com In the Mood for Love (2000). Unidos pela ausência dos seus cônjuges e pela descoberta de uma traição mútua, dois vizinhos veem nascer um sentimento inesperado: um amor reprimido pelo medo de cometerem os mesmos erros de quem os feriu. Esperamos por ti na sexta-feira, 4 de dezembro, no Auditório A.
+> **Sessão dupla com [2046 (2004)](/evento/2046)**
+
+O ciclo Wong Kar-wai continua com In the Mood for Love (2000). Unidos pela ausência dos seus cônjuges e pela descoberta de uma traição mútua, dois vizinhos veem nascer um sentimento inesperado: um amor reprimido pelo medo de cometerem os mesmos erros de quem os feriu. Esperamos por ti na sexta-feira, 4 de dezembro, no Auditório A.

@@ -22,4 +22,4 @@ duration: 150
 location: Auditório A
 ---
 
-O ciclo Wong Kar-wai continua na noite urbana de Fallen Angels (1995). Uma obra hipnótica que cruza duas histórias paralelas: a de um assassino contratado que tenta abandonar a sua vida violenta enquanto a sua parceira se apaixona perdidamente por ele, e a de um ex-recluso mudo que invade lojas fechadas durante a madrugada, cruzando-se com uma jovem de coração partido. Vem descobrir este clássico neo-noir na quarta-feira, 9 de dezembro, no Auditório A.
+Abrimos o ciclo de cinema de Wong Kar-wai na noite urbana de Fallen Angels (1995). Uma obra hipnótica que cruza duas histórias paralelas: a de um assassino contratado que tenta abandonar a sua vida violenta enquanto a sua parceira se apaixona perdidamente por ele, e a de um ex-recluso mudo que invade lojas fechadas durante a madrugada, cruzando-se com uma jovem de coração partido. Vem descobrir este clássico neo-noir na quarta-feira, 9 de dezembro, no Auditório A.
